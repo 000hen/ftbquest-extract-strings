@@ -1,5 +1,8 @@
 # FTBQuest Extract Keys
 
+> [!NOTE]
+> This is built with an AI Agent. I cannot promise the safety of this project. Use it at your own risk.
+
 A Rust tool to extract translatable text from FTBQuests SNBT files and replace them with translation keys.
 
 ## Features
